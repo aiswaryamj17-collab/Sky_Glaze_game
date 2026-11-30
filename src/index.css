@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', 'Nunito', system-ui, sans-serif;
+    --font-sans: 'Nunito', system-ui, -apple-system, sans-serif;
+    --ink: #4A2C2A;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    color: var(--ink);
+    touch-action: none;
+    overscroll-behavior: none;
+  }
+}
+
+.font-game {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile chunky cartoon button press physics */
+.game-btn-yellow {
+  background: linear-gradient(180deg, #FFE169 0%, #FFC336 58%, #F6A61F 100%);
+  border: 3.5px solid #4A2C2A;
+  box-shadow: 0 6px 0 #4A2C2A, inset 0 3px 0 rgba(255, 255, 255, 0.72), inset 0 -4px 0 rgba(196, 108, 12, 0.42);
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1), filter 120ms ease;
+}
+
+.game-btn-yellow:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow: 0 7px 0 #4A2C2A, inset 0 3px 0 rgba(255, 255, 255, 0.8), inset 0 -4px 0 rgba(196, 108, 12, 0.42);
+}
+
+.game-btn-yellow:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #4A2C2A, inset 0 2px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 0 rgba(196, 108, 12, 0.45);
+}
+
+.game-btn-pink {
+  background: linear-gradient(180deg, #FF9BB4 0%, #F76D93 62%, #E34F7A 100%);
+  border: 3.5px solid #4A2C2A;
+  box-shadow: 0 6px 0 #4A2C2A, inset 0 3px 0 rgba(255, 255, 255, 0.58), inset 0 -4px 0 rgba(168, 36, 78, 0.38);
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1), filter 120ms ease;
+}
+
+.game-btn-pink:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow: 0 7px 0 #4A2C2A, inset 0 3px 0 rgba(255, 255, 255, 0.65), inset 0 -4px 0 rgba(168, 36, 78, 0.38);
+}
+
+.game-btn-pink:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #4A2C2A, inset 0 2px 0 rgba(255, 255, 255, 0.45);
+}
+
+.game-btn-cream {
+  background: linear-gradient(180deg, #FFFDF8 0%, #FCEFD9 100%);
+  border: 3px solid #4A2C2A;
+  box-shadow: 0 5px 0 #4A2C2A, inset 0 2px 0 rgba(255, 255, 255, 0.9), inset 0 -3px 0 rgba(214, 179, 134, 0.45);
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.game-btn-cream:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 0 #4A2C2A, inset 0 2px 0 rgba(255, 255, 255, 0.95), inset 0 -3px 0 rgba(214, 179, 134, 0.45);
+}
+
+.game-btn-cream:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #4A2C2A, inset 0 2px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* Cute circular side icon button (Boba Tale inspired sticker bubble) */
+.game-icon-bubble {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF5E6 100%);
+  border: 3px solid #4A2C2A;
+  box-shadow: 0 4px 0 #4A2C2A, 0 0 0 3px rgba(255, 255, 255, 0.72), inset 0 2px 0 #FFFFFF;
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.game-icon-bubble:hover {
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 5px 0 #4A2C2A, 0 0 0 3px rgba(255, 255, 255, 0.85), inset 0 2px 0 #FFFFFF;
+}
+
+.game-icon-bubble:active {
+  transform: translateY(3px) scale(0.98);
+  box-shadow: 0 1px 0 #4A2C2A, 0 0 0 3px rgba(255, 255, 255, 0.7), inset 0 2px 0 #FFFFFF;
+}
+
+/* Illustrated cozy biscuit dialog panel */
+.game-panel {
+  background: #FFF9EE;
+  border: 3.5px solid #4A2C2A;
+  box-shadow: 0 9px 0 #4A2C2A, 0 18px 36px rgba(74, 44, 42, 0.24), inset 0 4px 0 #FFFFFF;
+}
+
+/* Floating cocoa HUD counter (Boba Tale top bar inspired) */
+.game-hud-bar {
+  background: #5B3935;
+  border: 3px solid #3D2220;
+  box-shadow: 0 4px 0 rgba(61, 34, 32, 0.55), inset 0 2px 0 rgba(255, 232, 214, 0.22);
+}
+
+/* Gentle floating title bob */
+@keyframes floatBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(-0.6deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(0.6deg);
+  }
+}
+
+.animate-float-bob {
+  animation: floatBob 3.2s ease-in-out infinite;
+}
+
+/* Text outline helper for crisp cartoon headings */
+.cartoon-stroke-sm {
+  text-shadow:
+    -1.5px -1.5px 0 #4A2C2A,
+     1.5px -1.5px 0 #4A2C2A,
+    -1.5px  1.5px 0 #4A2C2A,
+     1.5px  1.5px 0 #4A2C2A,
+     0px    3px   0 #4A2C2A;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-bob {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

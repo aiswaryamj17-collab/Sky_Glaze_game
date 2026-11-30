@@ -1,0 +1,6 @@
+{
+  "name": "Sky Glaze",
+  "description": "Catch falling doughnuts on a sliding plate and stack the tallest tower without letting a single one drop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
